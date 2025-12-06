@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOG.Store – Игровые ПК 2025 | Периферия </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO1.png" alt="LOG.Store" class="logo-img">
+                </a>
+                <div class="logo-text">
+                    <a href="index.html" class="logo-link">
+                        <h1>LOG.Store</h1>
+                    </a>
+                </div>
+            </div>
+
+            <div class="search-center">
+                <input type="text" placeholder="Введите название">
+                <button>Поиск</button>
+            </div>
+
+            <nav class="nav">
+                <a href="index.html" class="active">Главная</a>
+                <a href="components.html">Комплектующие</a>
+                <a href="periphery.html">Периферия</a>
+                <a href="contacts.html">Контакты</a>
+
+                <div class="cart-icon-container">
+                    <a href="#" class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!--ТОп бюджетных игр-->  <!--ТОп бюджетных игр-->  <!--ТОп бюджетных игр-->  <!--ТОп бюджетных игр-->  <!--ТОп бюджетных игр-->  <!--ТОп бюджетных игр-->
+    <section class="budget-pcs">
+        <h2 class="section-title">ТОП БЮДЖЕТНЫХ ИГРОВЫХ ПК</h2>
+        <div class="pc-grid">
+            <div class="pc-card">
+                <h3>LOG-STORM FHD</h3>
+                <ul class="pc-specs">
+                    <li>Процессор: Intel Core i5-13400F</li>
+                    <li>Видеокарта: NVIDIA RTX 4060 8GB</li>
+                    <li>Оперативная память: 16GB DDR4</li>
+                    <li>Накопитель: 1TB NVMe SSD</li>
+                    <li>Материнская плата: B760</li>
+                </ul>
+                <div class="pc-features">
+                    <span class="feature">FHD 144Hz</span>
+                    <span class="feature">Esports Ready</span>
+                    <span class="feature">Wi-Fi 6</span>
+                </div>
+                <div class="pc-price">64 990 ₽</div>
+                <button class="btn" onclick="addToCart('LOG-STORM FHD', '64 990 ₽', 'pc')">Купить сейчас</button>
+            </div>
+
+            <div class="pc-card">
+                <h3>LOG-THUNDER PRO</h3>
+                <ul class="pc-specs">
+                    <li>Процессор: AMD Ryzen 5 7600X</li>
+                    <li>Видеокарта: AMD RX 7600 8GB</li>
+                    <li>Оперативная память: 16GB DDR5</li>
+                    <li>Накопитель: 1TB NVMe SSD</li>
+                    <li>Материнская плата: B650</li>
+                </ul>
+                <div class="pc-features">
+                    <span class="feature">FHD 165Hz</span>
+                    <span class="feature">FreeSync</span>
+                    <span class="feature">RGB Lighting</span>
+                </div>
+                <div class="pc-price">72 990 ₽</div>
+                <button class="btn" onclick="addToCart('LOG-THUNDER PRO', '72 990 ₽', 'pc')">Купить сейчас</button>
+            </div>
+
+            <div class="pc-card">
+                <h3>LOG-ULTRA GAMING</h3>
+                <ul class="pc-specs">
+                    <li>Процессор: Intel Core i5-13600KF</li>
+                    <li>Видеокарта: NVIDIA RTX 4060 Ti 8GB</li>
+                    <li>Оперативная память: 32GB DDR4</li>
+                    <li>Накопитель: 2TB NVMe SSD</li>
+                    <li>Материнская плата: Z790</li>
+                </ul>
+                <div class="pc-features">
+                    <span class="feature">QHD Ready</span>
+                    <span class="feature">DLSS 3</span>
+                    <span class="feature">Liquid Cooling</span>
+                </div>
+                <div class="pc-price">89 990 ₽</div>
+                <button class="btn" onclick="addToCart('LOG-ULTRA GAMING', '89 990 ₽', 'pc')">Купить сейчас</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- премиальных ПК-->  <!-- премиальных ПК-->  <!-- премиальных ПК-->  <!-- премиальных ПК-->  <!-- премиальных ПК-->  <!-- премиальных ПК-->  <!-- премиальных ПК-->
+    <section class="premium-pcs">
+        <h2 class="section-title">ТОП ПРЕМИАЛЬНЫХ ИГРОВЫХ ПК</h2>
+        <div class="pc-grid">
+            <div class="pc-card premium">
+                <h3>LOG-TITAN ULTIMATE</h3>
+                <ul class="pc-specs">
+                    <li>Процессор: Intel Core i9-14900K</li>
+                    <li>Видеокарта: NVIDIA RTX 4090 24GB</li>
+                    <li>Оперативная память: 64GB DDR5 6000MHz</li>
+                    <li>Накопитель: 4TB NVMe SSD + 8TB HDD</li>
+                    <li>Материнская плата: Z790 AORUS</li>
+                </ul>
+                <div class="pc-features">
+                    <span class="feature premium-feature">8K Gaming</span>
+                    <span class="feature premium-feature">360Hz</span>
+                    <span class="feature premium-feature">Custom Loop</span>
+
+                </div>
+                <div class="pc-price premium-price">349 990 ₽</div>
+                <button class="btn premium-btn" onclick="addToCart('LOG-TITAN ULTIMATE', '349 990 ₽', 'pc')">Купить
+                    сейчас</button>
+            </div>
+
+            <div class="pc-card premium">
+                <h3>LOG-APEX PRO</h3>
+                <ul class="pc-specs">
+                    <li>Процессор: AMD Ryzen 9 7950X3D</li>
+                    <li>Видеокарта: AMD RX 7900 XTX 24GB</li>
+                    <li>Оперативная память: 32GB DDR5 5600MHz</li>
+                    <li>Накопитель: 2TB NVMe SSD Gen5</li>
+                    <li>Материнская плата: X670E Taichi</li>
+                </ul>
+                <div class="pc-features">
+                    <span class="feature premium-feature">8K 360Hz</span>
+                    <span class="feature premium-feature">AI Boost</span>
+                    <span class="feature premium-feature">RGB Ecosystem</span>
+                </div>
+                <div class="pc-price premium-price">289 990 ₽</div>
+                <button class="btn premium-btn" onclick="addToCart('LOG-APEX PRO', '289 990 ₽', 'pc')">Купить
+                    сейчас</button>
+            </div>
+
+            <div class="pc-card premium">
+                <h3>LOG-NEPTUNE ELITE</h3>
+                <ul class="pc-specs">
+                    <li>Процессор: Intel Core i7-14700K</li>
+                    <li>Видеокарта: NVIDIA RTX 4080 SUPER</li>
+                    <li>Оперативная память: 48GB DDR5 5200MHz</li>
+                    <li>Накопитель: 2TB NVMe SSD + 4TB SSD</li>
+                    <li>Материнская плата: Z790 ROG</li>
+                </ul>
+                <div class="pc-features">
+                    <span class="feature premium-feature">QHD 360Hz</span>
+                    <span class="feature premium-feature">AI Boost</span>
+                    <span class="feature premium-feature">Silent Build</span>
+                </div>
+                <div class="pc-price premium-price">219 990 ₽</div>
+                <button class="btn premium-btn" onclick="addToCart('LOG-NEPTUNE ELITE', '219 990 ₽', 'pc')">Купить
+                    сейчас</button>
+            </div>
+        </div>
+    </section>
+ <!-- Игровая Перефирия --> <!-- Игровая Перефирия --> <!-- Игровая Перефирия --> <!-- Игровая Перефирия --> <!-- Игровая Перефирия --> <!-- Игровая Перефирия -->
+    <section class="peripherals">
+        <h2 class="section-title">ИГРОВАЯ ПЕРИФЕРИЯ</h2>
+        <div class="peripheral-grid">
+            <a href="periphery.html?category=keyboards" class="peripheral-card-link">
+                <div class="peripheral-card">
+                    <div class="peripheral-icon">
+                        <i class="fas fa-keyboard"></i>
+                    </div>
+                    <h3>Клавиатуры</h3>
+                </div>
+            </a>
+
+            <a href="periphery.html?category=mice" class="peripheral-card-link">
+                <div class="peripheral-card">
+                    <div class="peripheral-icon">
+                        <i class="fas fa-mouse"></i>
+                    </div>
+                    <h3>Игровые мыши</h3>
+                </div>
+            </a>
+
+            <a href="periphery.html?category=headsets" class="peripheral-card-link">
+                <div class="peripheral-card">
+                    <div class="peripheral-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Геймерские наушники</h3>
+                </div>
+            </a>
+
+            <a href="periphery.html?category=monitors" class="peripheral-card-link">
+                <div class="peripheral-card">
+                    <div class="peripheral-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Мониторы</h3>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>LOG.Store</h3>
+                <ul>
+                    <li><a href="#">О компании</a></li>
+                    <li><a href="#">Отзывы</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Каталог</h3>
+                <ul>
+                    <li><a href="#">Игровые ПК</a></li>
+                    <li><a href="#">Комплектующие</a></li>
+                    <li><a href="#">Периферия</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Помощь</h3>
+                <ul>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Гарантия</a></li>
+                    <li><a href="#">Сборка ПК</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Контакты</h3>
+                <ul>
+                    <li>+7 (928) 878-75-53</li>
+                    <li>log.store@mail.ru</li>
+                    <li>Махачкала, ул. Шамиля, 31</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LOG.Store.</p>
+        </div>
+    </footer>
+    <!-- ОКНО КОРЗИНЫ -->   <!-- ОКНО КОРЗИНЫ -->   <!-- ОКНО КОРЗИНЫ -->   <!-- ОКНО КОРЗИНЫ -->   <!-- ОКНО КОРЗИНЫ -->   <!-- ОКНО КОРЗИНЫ -->   <!-- ОКНО КОРЗИНЫ -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2>🛒 Корзина</h2>
+                <button class="close-cart">&times;</button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <div class="cart-empty">Корзина пуста</div>
+            </div>
+
+            <div class="cart-total">
+                Итого: <span id="cart-total-price">0 ₽</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

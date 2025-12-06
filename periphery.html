@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Периферия | LOG.Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO1.png" alt="LOG.Store" class="logo-img">
+                </a>
+                <div class="logo-text">
+                    <a href="index.html" class="logo-link">
+                        <h1>LOG.Store</h1>
+                    </a>
+                </div>
+            </div>
+
+            <div class="search-center">
+                <input type="text" placeholder="Введите название">
+                <button>Поиск</button>
+            </div>
+
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="components.html">Комплектующие</a>
+                <a href="periphery.html" class="active">Периферия</a>
+                <a href="contacts.html">Контакты</a>
+
+                <div class="cart-icon-container">
+                    <a href="#" class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="products-header">
+        <div class="container">
+            <h1>Игровая периферия</h1>
+        </div>
+    </section>
+
+    <section class="category-selection">
+        <div class="container">
+            <div class="category-grid">
+                <div class="category-card" data-category="mice">
+                    <div class="category-icon"><i class="fas fa-mouse"></i></div>
+                    <h3>Мыши</h3>
+                    <p>Игровые мыши</p>
+                    <span class="category-count">4 товара</span>
+                </div>
+                <div class="category-card" data-category="keyboards">
+                    <div class="category-icon"><i class="fas fa-keyboard"></i></div>
+                    <h3>Клавиатуры</h3>
+                    <p>Механические и мембранные</p>
+                    <span class="category-count">3 товара</span>
+                </div>
+                <div class="category-card" data-category="headsets">
+                    <div class="category-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>Наушники</h3>
+                    <p>Игровые гарнитуры</p>
+                    <span class="category-count">3 товара</span>
+                </div>
+                <div class="category-card" data-category="monitors">
+                    <div class="category-icon"><i class="fas fa-tv"></i></div>
+                    <h3>Мониторы</h3>
+                    <p>Игровые и профессиональные</p>
+                    <span class="category-count">4 товара</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products-section" class="products-section" style="display: none;">
+        <div class="container">
+            <div class="products-header-section">
+                <div class="section-header">
+                    <h2 id="category-title">Мыши</h2>
+                    <button id="back-to-categories" class="btn-back">
+                        <i class="fas fa-arrow-left"></i> Назад к категориям
+                    </button>
+                </div>
+            </div>
+            <div class="products-container">
+                <div id="products-grid" class="products-grid"></div>
+            </div>
+        </div>
+    </section>
+    <!--  ОКНО КОРЗИНЫ --> <!--  ОКНО КОРЗИНЫ --> <!--  ОКНО КОРЗИНЫ --> <!--  ОКНО КОРЗИНЫ --> <!--  ОКНО КОРЗИНЫ -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2>🛒 Корзина</h2>
+                <button class="close-cart">&times;</button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <div class="cart-empty">Корзина пуста</div>
+            </div>
+
+            <div class="cart-total">
+                Итого: <span id="cart-total-price">0 ₽</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

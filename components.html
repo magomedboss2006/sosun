@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Комплектующие | LOG.Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="LOGO1.png" alt="LOG.Store" class="logo-img">
+                </a>
+                <div class="logo-text">
+                    <a href="index.html" class="logo-link">
+                        <h1>LOG.Store</h1>
+                    </a>
+                </div>
+            </div>
+
+            <div class="search-center">
+                <input type="text" placeholder="Введите название">
+                <button>Поиск</button>
+            </div>
+
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="components.html" class="active">Комплектующие</a>
+                <a href="periphery.html">Периферия</a>
+                <a href="contacts.html">Контакты</a>
+                <div class="cart-icon-container">
+                    <a href="#" class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="products-header">
+        <div class="container">
+            <h1>Комплектующие для ПК</h1>
+        </div>
+    </section>
+
+    <section class="category-selection">
+        <div class="container">
+            <div class="category-grid">
+                <div class="category-card" data-category="gpu">
+                    <div class="category-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Видеокарты</h3>
+                    <p>NVIDIA RTX, AMD Radeon</p>
+                    <span class="category-count">12 товаров</span>
+                </div>
+
+                <div class="category-card" data-category="cpu">
+                    <div class="category-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Процессоры</h3>
+                    <p>Intel Core, AMD Ryzen</p>
+                    <span class="category-count">8 товаров</span>
+                </div>
+
+                <div class="category-card" data-category="ram">
+                    <div class="category-icon">
+                        <i class="fas fa-memory"></i>
+                    </div>
+                    <h3>Оперативная память</h3>
+                    <p>DDR4, DDR5 для игр</p>
+                    <span class="category-count">15 товаров</span>
+                </div>
+
+                <div class="category-card" data-category="motherboard">
+                    <div class="category-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Материнские платы</h3>
+                    <p>ATX, Micro-ATX, Mini-ITX</p>
+                    <span class="category-count">10 товаров</span>
+                </div>
+
+                <div class="category-card" data-category="psu">
+                    <div class="category-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Блоки питания</h3>
+                    <p>80 Plus Gold, Platinum</p>
+                    <span class="category-count">7 товаров</span>
+                </div>
+
+                <div class="category-card" data-category="storage">
+                    <div class="category-icon">
+                        <i class="fas fa-hdd"></i>
+                    </div>
+                    <h3>Накопители</h3>
+                    <p>SSD, HDD, NVMe</p>
+                    <span class="category-count">18 товаров</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products-section" class="products-section" style="display: none;">
+        <div class="container">
+            <div class="products-header-section">
+                <div class="section-header">
+                    <h2 id="category-title">Оперативная память</h2>
+                    <button id="back-to-categories" class="btn-back">
+                        <i class="fas fa-arrow-left"></i> Назад к категориям
+                    </button>
+                </div>
+            </div>
+
+            <div class="products-container">
+                <div id="products-grid" class="products-grid">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ОКНО КОРЗИНЫ --> <!-- ОКНО КОРЗИНЫ --> <!-- ОКНО КОРЗИНЫ --> <!-- ОКНО КОРЗИНЫ --> <!-- ОКНО КОРЗИНЫ --> <!-- ОКНО КОРЗИНЫ -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2>🛒 Корзина</h2>
+                <button class="close-cart">&times;</button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <div class="cart-empty">Корзина пуста</div>
+            </div>
+
+            <div class="cart-total">
+                Итого: <span id="cart-total-price">0 ₽</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
